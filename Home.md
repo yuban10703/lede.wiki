@@ -1,1 +1,1 @@
-Welcome to the lede wiki!
+﻿Welcome to Lean's  git source of OpenWrt and packages
