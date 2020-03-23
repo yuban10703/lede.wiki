@@ -42,7 +42,7 @@
 * **[两步验证](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Two-factor-authentication-zh-CN)**
 
 ## 开发者
-* **[1111译](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Compilation-zh-CN)**
+1. test
 
 ### 123
 * **[编译](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Compilation-zh-CN)**
